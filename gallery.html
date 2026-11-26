@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery · Sehoon Shim</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+
+<nav class="top"><div class="wrap">
+  <a class="home" href="index.html">Sehoon Shim</a>
+  <a href="index.html#research">Research</a>
+  <a href="index.html#teaching">Teaching</a>
+  <a href="index.html#life">Life</a>
+  <a class="on" href="gallery.html">Gallery</a>
+  <a href="cv/Sehoon_Shim_CV.pdf" download="Sehoon_Shim_CV.pdf">CV</a>
+</div></nav>
+
+<div class="wrap">
+  <section style="padding-top:36px">
+    <h1 style="margin:0 0 6px;font-size:28px">Gallery</h1>
+    <p style="color:var(--muted)">Snapshots from six months in College Park, Maryland (2024), and life underwater and in the pool.</p>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <footer>© 2026 Sehoon Shim · <a href="index.html">Home</a></footer>
+</div>
+
+<div class="lb" id="lb" onclick="this.classList.remove('on')">
+  <img id="lbimg" alt="" />
+  <p id="lbcap"></p>
+</div>
+
+<!--
+  HOW TO ADD PHOTOS
+  1. Put image files in the  gallery/  folder (JPG, ideally ≤ 2000px on the long side).
+  2. Add one line per photo to the PHOTOS list below:
+       { src: "gallery/umd-campus.jpg", caption: "McKeldin Mall, UMD", tag: "USA" },
+     tag is used for the filter buttons (e.g. "USA", "Diving", "Swimming").
+-->
+<script>
+const PHOTOS = [
+  // { src: "gallery/example.jpg", caption: "Caption here", tag: "USA" },
+];
+
+const grid = document.getElementById("grid");
+const filters = document.getElementById("filters");
+const lb = document.getElementById("lb");
+
+function render(tag) {
+  grid.innerHTML = "";
+  const list = PHOTOS.filter(p => !tag || p.tag === tag);
+  if (!list.length) {
+    grid.innerHTML = '<div class="empty">Photos coming soon.</div>';
+    grid.style.columns = "auto";
+    return;
+  }
+  grid.style.columns = "";
+  for (const p of list) {
+    const f = document.createElement("figure");
+    f.innerHTML = `<img loading="lazy" src="${p.src}" alt="${p.caption || ""}"><figcaption>${p.caption || ""}</figcaption>`;
+    f.onclick = () => {
+      document.getElementById("lbimg").src = p.src;
+      document.getElementById("lbcap").textContent = p.caption || "";
+      lb.classList.add("on");
+    };
+    grid.appendChild(f);
+  }
+}
+
+const tags = [...new Set(PHOTOS.map(p => p.tag).filter(Boolean))];
+if (tags.length > 1) {
+  for (const t of ["All", ...tags]) {
+    const b = document.createElement("button");
+    b.textContent = t;
+    if (t === "All") b.classList.add("on");
+    b.onclick = () => {
+      filters.querySelectorAll("button").forEach(x => x.classList.remove("on"));
+      b.classList.add("on");
+      render(t === "All" ? null : t);
+    };
+    filters.appendChild(b);
+  }
+}
+document.addEventListener("keydown", e => { if (e.key === "Escape") lb.classList.remove("on"); });
+render(null);
+</script>
+</body>
+</html>

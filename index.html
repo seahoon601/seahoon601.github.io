@@ -2,85 +2,206 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Sehoon's Portfolio</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 800px;
-      margin: auto;
-      padding: 20px;
-      line-height: 1.6;
-    }
-    img.profile {
-      width: 150px;
-      border-radius: 50%;
-    }
-    header, section {
-      margin-bottom: 40px;
-    }
-    .button {
-      background-color: #4CAF50;
-      color: white;
-      padding: 12px 24px;
-      text-decoration: none;
-      border-radius: 8px;
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sehoon Shim</title>
+  <meta name="description" content="Sehoon Shim — software / infrastructure engineer and database & recommender systems researcher. M.S. CSE, Sogang University." />
+  <meta property="og:title" content="Sehoon Shim" />
+  <meta property="og:description" content="Database systems, spatial indexing, recommender systems, and AI education." />
+  <meta property="og:image" content="https://seahoon601.github.io/photo.jpg" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body>
-  <header>
-    <h1>Hello, I'm Sehoon Shim!</h1>
-    <p>Computer Science graduate student specializing in spatial databases and machine learning.</p>
-  </header>
+<body id="top">
 
-  <section>
-    <h2>👤 About Me</h2>
-    <img src="photo.jpg" alt="Profile photo" class="profile"/>
-    <p>
-      I'm currently pursuing my M.S. in Computer Science at Sogang University, South Korea.  
-      My research focuses on spatial databases, and machine learning applications in data systems.
-      I also have hands-on experience in system administration, having managed servers in the University of Maryland, College Park of the U.S. during my internship.
-    </p>
-  </section>
+<nav class="top"><div class="wrap">
+  <a class="home" href="#top">Sehoon Shim</a>
+  <a href="#news">News</a>
+  <a href="#research">Research</a>
+  <a href="#teaching">Teaching</a>
+  <a href="#life">Life</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="cv/Sehoon_Shim_CV.pdf" download="Sehoon_Shim_CV.pdf">CV</a>
+</div></nav>
 
-  <section>
-    <h2>🧑‍🎓 Education</h2>
+<div class="wrap">
+
+<header class="hero">
+  <img src="photo.jpg" alt="Sehoon Shim" />
+  <div>
+    <h1>Sehoon Shim<span class="ko">심세훈</span></h1>
+    <p>I build data systems that stay up, and I teach people how to make AI actually useful at work.</p>
+    <div class="links">
+      <a href="mailto:seahoon601@gmail.com"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7zm16 2.8-8 5-8-5V17h16z"/></svg>Email</a>
+      <a href="cv/Sehoon_Shim_CV.pdf" download="Sehoon_Shim_CV.pdf"><svg viewBox="0 0 24 24"><path d="M11 3h2v9.6l3.3-3.3 1.4 1.4L12 16.4l-5.7-5.7 1.4-1.4 3.3 3.3zM4 18h16v2H4z"/></svg>CV (PDF)</a>
+      <a href="https://github.com/seahoon601"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>GitHub</a>
+      <a href="https://www.linkedin.com/in/sehoonshim/"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6.1V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <p>
+    I'm a software and infrastructure engineer with a research background in <b>database systems</b> and
+    <b>recommender systems</b>. I did my M.S. in Computer Science &amp; Engineering at
+    <a href="https://www.sogang.ac.kr/">Sogang University</a> with Prof. Sungwon Jung, where I worked on
+    spatial indexing for streaming vehicle data with <a href="https://www.etri.re.kr/">ETRI</a> and wrote my
+    thesis on graph-based test-time re-ranking for recommendation.
+  </p>
+  <p>
+    Before that I spent half a year at the <a href="https://umd.edu/">University of Maryland</a> building a
+    research data server from bare metal for a cosmic-ray physics group — RAID, MySQL replication, and a lot
+    of reading logs. These days I coach hands-on AI labs for enterprise teams at FastCampus
+    (Samsung, POSCO, kt, Hyundai Mobis, and more), mostly debugging LangChain agents and Copilot workflows in real time.
+  </p>
+  <p>
+    Outside of computers I'm a SCUBA instructor, a lifeguard, and a masters swimmer.
+  </p>
+</section>
+
+<section>
+  <h2>Timeline</h2>
+  <ul class="tl">
+    <li><img class="logo" src="logos/fastcampus.png" alt="FastCampus" /><div>
+      <div class="what">Day1 Company (FastCampus) — AI Practice Coach</div>
+      <div class="when">Jun. 2026 – present · Seoul</div>
+      Coaching corporate AI training (LangChain agents, agentic RAG, Copilot, GenAI automation). Also dispatched with Hunet.
+    </div></li>
+    <li><img class="logo" src="logos/sogang.png" alt="Sogang University" /><div>
+      <div class="what">Sogang University — M.S. Computer Science &amp; Engineering</div>
+      <div class="when">Sep. 2023 – Aug. 2026 · Seoul · BK21 full-ride scholarship</div>
+      Database lab. Spatial indexing (HQ-sLSM, gRPC) with ETRI; thesis on graph-based re-ranking for recommendation. TA for 15 course sections.
+    </div></li>
+    <li><img class="logo" src="logos/umd.svg" alt="University of Maryland" /><div>
+      <div class="what">University of Maryland, College Park — System Engineer (J-1 Scholar)</div>
+      <div class="when">Jan. 2024 – Jul. 2024 · College Park, MD</div>
+      Built and ran the data server for the Cosmic-Ray Physics Group: RAID 5, MySQL master–slave replication, zero data loss.
+    </div></li>
+    <li><img class="logo" src="logos/dongguk.svg" alt="Dongguk University" /><div>
+      <div class="what">Dongguk University — B.S. Multimedia Engineering</div>
+      <div class="when">Mar. 2017 – Feb. 2023 · Seoul</div>
+      Also: SCUBA instructor at the university diving club.
+    </div></li>
+    <li><img class="logo" src="logos/navy.svg" alt="Republic of Korea Navy" /><div>
+      <div class="what">Republic of Korea Navy</div>
+      <div class="when">Feb. 2018 – Dec. 2019</div>
+      Military service, honorably discharged as sergeant.
+    </div></li>
+  </ul>
+</section>
+
+<section id="news">
+  <h2>News</h2>
+  <ul class="news" id="newslist">
+    <li><span class="d">Dec 2026</span><span>Mentoring at the S-OIL 2026 AX Ideation Camp, and teaching Copilot to Tokyo Electron Korea executives <span class="soon">upcoming</span></span></li>
+    <li><span class="d">Nov 2026</span><span>Finished coaching the Samsung Electronics DX <i>AI Essential</i> course — 8 cohorts of a 3-day online course.</span></li>
+    <li><span class="d">Oct 2026</span><span>Assistant instructor for <i>AI for Researchers</i> at GIST, and the weekly Soulbrain AX Enabler program.</span></li>
+    <li><span class="d">Sep 2026</span><span>One of my POSCO A&amp;C AI AX Competition teams won the Excellence Award; 3 of my 5 teams placed 1st–3rd at the midterm review.</span></li>
+    <li><span class="d">Aug 2026</span><span>Graduated with an M.S. from Sogang University. 🎓</span></li>
+    <li class="more"><span class="d">Jun 2026</span><span>Submitted my M.S. thesis on graph-based test-time re-ranking. Started at FastCampus as an AI practice coach.</span></li>
+    <li class="more"><span class="d">Dec 2025</span><span>Wrapped up the ETRI joint project — stream-based spatial indexing service for vehicle location data.</span></li>
+    <li class="more"><span class="d">Jan 2024</span><span>Moved to College Park, MD for a J-1 scholar position at UMD. (<a href="gallery.html">photos</a>)</span></li>
+  </ul>
+  <button class="toggle" onclick="this.previousElementSibling.classList.toggle('open');this.textContent=this.textContent==='Show more'?'Show less':'Show more'">Show more</button>
+</section>
+
+<section id="research">
+  <h2>Research &amp; Projects</h2>
+
+  <div class="item">
+    <div class="t">Graph-based Test-time Re-ranking for Recommendation <span style="color:var(--muted);font-weight:400">— M.S. thesis</span></div>
+    <div class="meta">Sogang University · 2025 – 2026 · <i>An Effective Fine-Tuning Technique Non-parametric Graph Convolution for Re-ranking in Recommendation Systems</i></div>
+    CTR models score each user–item pair on its own, so they miss what similar users liked. My method (CAN) re-ranks a
+    trained model's top-k list at test time — no retraining — using a small local graph of neighbors. It keeps rating
+    strength instead of 0/1 edges and fills missing entries with item-based CF instead of treating them as "no".
     <ul>
-      <li><strong>Dongguk University</strong> – B.S 2022 </li>
-      <li><strong>Sogang University</strong> – M.S 2026(expected)</li>
-      <li><strong>?</strong> TBD </li>
+      <li>Beat prior re-rankers in <b>58 of 64</b> settings (4 datasets × 4 CTR backbones) on NDCG@10.</li>
+      <li>Average <b>+14.03%</b> relative gain, up to <b>+50.7%</b> on MovieLens-1M.</li>
     </ul>
-  </section>
+    <div class="tags"><span>Recommender systems</span><span>GNN</span><span>PyTorch</span><span>PyG</span></div>
+  </div>
 
-  <section>
-    <h2>📄 CV</h2>
-    <a href="cv.pdf" class="button" download>Download My CV</a>
-  </section>
-
-  <section>
-    <h2>💻 Projects & Research</h2>
+  <div class="item">
+    <div class="t">Stream-based Spatial Indexing Service for Vehicle Location Data</div>
+    <div class="meta">Joint research with ETRI · funded by MSIT · Sep. 2024 – Dec. 2025</div>
+    Turned our lab's HQ-sLSM Tree into a C++ gRPC service: clients stream GeoHash-encoded vehicle positions, the
+    server keeps a 10-level LSM structure with Bloom filters and fence pointers, and answers Range / kNN queries.
     <ul>
-      <li><strong>Research 1</strong> – GAE-based Document Embedding for Clustering</li>
-      <li><strong>Research 2</strong> – Cross modal retreval indexing</li>
-      <li><strong>Research 3</strong> – Top-down R-tree Packing indexing</li>
+      <li>Best insertion speed among 4 spatial indexes at 5M–10M points; about half the disk of R-tree (120 MB vs. ~240 MB).</li>
+      <li>In the final year both project leads changed. I went to ETRI in Daejeon, reproduced a bug where records
+        after #4,096 vanished, traced it to file-based vs. stream input, and fixed it.</li>
     </ul>
-  </section>
+    <div class="tags"><span>C++</span><span>gRPC</span><span>Protobuf</span><span>LSM-tree</span><span>GeoHash</span></div>
+  </div>
 
-  <section>
-    <h2>😎 etc.</h2>
-    <ul>
-      <li><strong>SDI SCUBA Instructer</strong> – Scuba Diving International(SDI) Instructor</li>
-      <li><strong>Life Guard</strong> – Red Cross KOREA Life Guard</li>
-      <li><strong>Swimmer</strong> </li>
-    </ul>
-  </section>
+  <div class="item">
+    <div class="t">Research Data Server for a Physics Lab</div>
+    <div class="meta">University of Maryland, Cosmic-Ray Physics Group · 2024</div>
+    Dell PowerEdge R430 from bare metal: Scientific Linux 7.9, RAID 5 (~3 TB), MySQL 8.0 master–slave replication,
+    and a PHP upload tool on Apache. Recovered a failed mysqldump by tracing the corrupted tablespace table by table.
+    Served ~20 researchers with zero data loss.
+    <div class="tags"><span>Linux</span><span>RAID</span><span>MySQL replication</span><span>Apache</span></div>
+  </div>
+</section>
 
-  <section>
-    <h2>📬 Contact</h2>
-    <p>Email: seahoon601@gmail.com</p>
-    <p>GitHub: <a href="https://github.com/seahoon601">github.com/seahoon601</a></p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/sehoonshim/">(sehoonshim)</a></p>
-  </section>
+<section id="teaching">
+  <h2>Teaching</h2>
+  <p><b>Teaching Assistant, Sogang University</b> (Fall 2023 – Spring 2026) — 15 course sections across the
+    Graduate School of IT and the undergraduate CSE program:</p>
+  <table class="teach ta">
+    <tr><td>Spring 2026</td><td>CSW3010 Introduction to Algorithms</td></tr>
+    <tr><td>Fall 2025</td><td>CSW2030 Introduction to Data Structures</td></tr>
+    <tr><td>Spring 2025</td><td>CSE4110 Database Systems</td></tr>
+    <tr><td>Fall 2024</td><td>
+      GITA306 Machine Learning II<br>
+      GITA307 Ethereum: Theory and Applications<br>
+      GITA317 Python Machine Learning II<br>
+      GITA338 Spatial Information Processing Systems<br>
+      GITA385 Fundamentals of Deep Learning<br>
+      GITA390 Time Series Analysis and Forecasting
+    </td></tr>
+    <tr><td>Fall 2023</td><td>
+      GITA306 Machine Learning II<br>
+      GITA312 Software Project Management<br>
+      GITA317 Python Machine Learning II<br>
+      GITA330 Computer Graphics<br>
+      GITA341 Natural Language Processing<br>
+      GITA385 Fundamentals of Deep Learning
+    </td></tr>
+  </table>
+  <p style="margin-top:18px"><b>Corporate AI training</b> as practice coach / mentor / assistant instructor at FastCampus and Hunet:</p>
+  <table class="teach">
+    <tr><td>Dec 2026</td><td>Korea Automotive Technology Institute — Generative AI for staff <span class="soon">upcoming</span></td><td>8 h</td></tr>
+    <tr><td>Dec 2026</td><td>Tokyo Electron Korea — Copilot for executives <span class="soon">upcoming</span></td><td>4 h</td></tr>
+    <tr><td>Dec 2026</td><td>S-OIL — 2026 AX Ideation Camp, mentor <span class="soon">upcoming</span></td><td>26 h</td></tr>
+    <tr><td>Nov 2026</td><td>Ewha Womans University — Advanced AI for staff</td><td>4 h</td></tr>
+    <tr><td>Nov 2026</td><td>Tranet — Data analysis &amp; visualization with GenAI (Hunet)</td><td>8 h</td></tr>
+    <tr><td>Oct 2026</td><td>GIST — AI for Researchers (Hunet)</td><td>6 h</td></tr>
+    <tr><td>Oct 2026</td><td>Soulbrain — AX Enabler program (weekly)</td><td>19 h</td></tr>
+    <tr><td>Sep – Nov 2026</td><td>Samsung Electronics DX — AI Essential, online coach (8 cohorts × 3-day course)</td><td>192 h</td></tr>
+    <tr><td>Sep 2026</td><td>kt is — Copilot Agent</td><td>7 h</td></tr>
+    <tr><td>Aug 2026</td><td>Hyundai Mobis — GenAI &amp; Selenium web automation</td><td>4 h</td></tr>
+    <tr><td>Aug – Sep 2026</td><td>POSCO A&amp;C — AI AX Competition, mentor</td><td>34 h</td></tr>
+    <tr><td>Jun 2026</td><td>Samsung Electronics — SW Academy hands-on coach</td><td>16 h</td></tr>
+  </table>
+</section>
+
+<section id="life">
+  <h2>Outside the lab</h2>
+  <div class="cards">
+    <div class="card"><div class="e">🤿</div><div class="t">SCUBA Instructor</div>
+      <p>SDI (Scuba Diving International) instructor. Taught theory and pool sessions and guided dives for my university club, and issued Open Water certifications.</p></div>
+    <div class="card"><div class="e">🛟</div><div class="t">Lifeguard</div>
+      <p>Korean Red Cross certified lifeguard.</p></div>
+    <div class="card"><div class="e">🏊</div><div class="t">Masters Swimmer</div>
+      <p>Head of training at Sogang Stroke. Our team placed at the 2026 Barrel Sprint masters meet. Also trained with STROKER, an inter-collegiate team.</p></div>
+    <div class="card"><div class="e">🇺🇸</div><div class="t">Life in Maryland</div>
+      <p>Six months in College Park, 2024. <a href="gallery.html">See the gallery →</a></p></div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Sehoon Shim · Plain HTML &amp; CSS, inspired by <a href="https://karpathy.ai/">karpathy.ai</a>
+</footer>
+
+</div>
 </body>
 </html>
